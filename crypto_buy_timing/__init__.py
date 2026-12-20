@@ -1,7 +1,7 @@
 """Crypto Buy Timing — signaux d'achat pour LUMIAION.
 
-Analyse les prix récents de BTC/USDT et de l'or (XAU/USD, via le jeton
-PAX Gold/PAXG comme proxy temps réel) pour proposer un signal d'achat
+Analyse les prix récents de BTC/USDT, de Nano (XNO/USD) et de l'or
+(XAU/USD, via le jeton PAX Gold/PAXG comme proxy temps réel) pour proposer un signal d'achat
 actuel (RSI, moyennes mobiles, bandes de Bollinger) ainsi que les heures
 et jours historiquement les plus favorables pour acheter.
 """

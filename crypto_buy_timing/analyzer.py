@@ -14,6 +14,16 @@ ASSETS = [
         "note": "Données Kraken (BTC/USDT, bougies horaires).",
     },
     {
+        "id": "nano",
+        "label": "XNO/USD",
+        "name": "Nano",
+        "kraken_pair": "NANOUSD",
+        "note": (
+            "Données Kraken pour Nano (XNO), listé sous l'actif NANO "
+            "sur Kraken (bougies horaires)."
+        ),
+    },
+    {
         "id": "gold",
         "label": "OR (XAU/USD)",
         "name": "Or",

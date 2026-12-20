@@ -15,7 +15,7 @@
   [docs/04_agents/SOHMA_AGENT.md](docs/04_agents/SOHMA_AGENT.md).
 - 💰 **Crypto Buy Timing** — web dashboard (`/crypto`) showing current buy
   signals (RSI, moving averages, Bollinger Bands) and the historically best
-  hours/days to buy for BTC/USDT and Gold (XAU/USD). See
+  hours/days to buy for BTC/USDT, Nano (XNO/USD) and Gold (XAU/USD). See
   [CRYPTO_BUY_TIMING.md](CRYPTO_BUY_TIMING.md). In the OSG Grand Archives this
   runtime is **VORTEX** — see
   [docs/04_agents/VORTEX_AGENT.md](docs/04_agents/VORTEX_AGENT.md).
