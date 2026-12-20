@@ -1,8 +1,9 @@
 # 💰 Crypto Buy Timing
 
 Crypto Buy Timing est le mini tableau de bord de LUMIAION qui indique, pour
-**BTC/USDT** et **l'Or (XAU/USD)**, s'il s'agit actuellement d'un bon moment
-pour acheter, et quels sont historiquement les meilleurs horaires.
+**BTC/USDT**, **Nano (XNO/USD)** et **l'Or (XAU/USD)**, s'il s'agit
+actuellement d'un bon moment pour acheter, et quels sont historiquement les
+meilleurs horaires.
 
 ## Accès
 
@@ -15,6 +16,8 @@ Toutes les données viennent de l'**API publique Kraken** (sans clé API,
 bougies horaires sur ~30 jours) :
 
 - **BTC/USDT** : paire `BTCUSDT`.
+- **Nano (XNO/USD)** : paire `NANOUSD` — Kraken liste l'actif sous le nom
+  `NANO` ; le ticker de la crypto est `XNO`.
 - **Or (XAU/USD)** : paire `PAXGUSD` — [PAX Gold (PAXG)](https://paxos.com/paxgold/)
   est un jeton adossé 1:1 à une once d'or fin et trade en quasi temps réel
   au cours du spot XAU/USD. Il sert de proxy fiable et sans clé API pour le
